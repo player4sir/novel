@@ -87,6 +87,21 @@ export default {
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
       },
+      typography: {
+        DEFAULT: {
+          css: {
+            maxWidth: '42rem',
+            color: 'hsl(var(--foreground))',
+            p: {
+              marginTop: '1em',
+              marginBottom: '1em',
+            },
+            'h1, h2, h3, h4': {
+              color: 'hsl(var(--foreground))',
+            },
+          },
+        },
+      },
       keyframes: {
         "accordion-down": {
           from: { height: "0" },
